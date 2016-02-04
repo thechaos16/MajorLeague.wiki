@@ -13,3 +13,8 @@
 4. Data sampler
  - sampling data if there are too many data inside
  - Monte-Carlo
+5. Graphical model
+ - Bayesian Network
+ - CRF
+6. Linear model
+ - Linear regressor
